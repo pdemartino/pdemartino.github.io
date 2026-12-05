@@ -2,4 +2,4 @@ User-agent: *
 
 Disallow: /norobots/
 
-Sitemap: https://pdemartino.github.io/sitemap.xml
+Sitemap: https://www.pdemartino.com/sitemap.xml
