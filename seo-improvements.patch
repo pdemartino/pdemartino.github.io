@@ -1,0 +1,65 @@
+diff --git a/config/_default/hugo.toml b/config/_default/hugo.toml
+--- a/config/_default/hugo.toml
++++ b/config/_default/hugo.toml
+@@ -31,8 +31,8 @@ enableEmoji = true
+ [taxonomies]
+   tag = "tags"
+   category = "categories"
+   author = "authors"
+   series = "series"
+ 
+ [sitemap]
+-  changefreq = 'daily'
++  changefreq = 'weekly'
+   filename = 'sitemap.xml'
+   priority = 0.5
+diff --git a/config/_default/languages.en.toml b/config/_default/languages.en.toml
+--- a/config/_default/languages.en.toml
++++ b/config/_default/languages.en.toml
+@@ -11,7 +11,7 @@ weight = 1
+   isoCode = "en"
+   rtl = false
+   dateFormat = "2 January 2006"
+   # logo = "img/logo.png"
+   # secondaryLogo = "img/secondary-logo.png"
+-  # description = "My awesome website"
++  description = "Pasquale De Martino — Senior Software Engineer and amateur theatre actor based in Rome."
+   # copyright = "Copy, _right?_ :thinking_face:"
+ 
+ [params.author]
+diff --git a/config/_default/languages.it.toml b/config/_default/languages.it.toml
+--- a/config/_default/languages.it.toml
++++ b/config/_default/languages.it.toml
+@@ -11,7 +11,7 @@ weight = 1
+   isoCode = "it"
+   rtl = false
+   dateFormat = "2 January 2006"
+   # logo = "img/logo.png"
+   # secondaryLogo = "img/secondary-logo.png"
+-  # description = "My awesome website"
++  description = "Pasquale De Martino — Senior Software Engineer e attore di teatro amatoriale a Roma."
+   # copyright = "Copy, _right?_ :thinking_face:"
+ 
+ [params.author]
+diff --git a/config/_default/params.toml b/config/_default/params.toml
+--- a/config/_default/params.toml
++++ b/config/_default/params.toml
+@@ -13,7 +13,7 @@ autoSwitchAppearance = true
+ 
+ enableA11y = false
+ enableSearch = true
+ enableCodeCopy = false
+-enableStructuredBreadcrumbs = false
++enableStructuredBreadcrumbs = true
+ # enableStyledScrollbar = true # disable to use native scrollbar style (defaults to true)
+ 
+ replyByEmail = false
+@@ -28,7 +28,7 @@ disableTextInHeader = false
+ # backgroundImageWidth = 1200
+ 
+ # defaultBackgroundImage = "IMAGE.jpg" # used as default for background images
+-# defaultSocialImage = "/android-chrome-512x512.png" # used as default for social media sharing (Open Graph and Twitter)
++defaultSocialImage = "/android-chrome-512x512.png" # used as default for social media sharing (Open Graph and Twitter)
+ hotlinkFeatureImage = false
+ # Thumbnail aspect ratio as a number (e.g., "1.5", "1.0", "1.777")
+ # thumbnailAspectRatio = "1.5"
