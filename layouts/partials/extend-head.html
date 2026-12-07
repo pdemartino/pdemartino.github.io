@@ -1,0 +1,19 @@
+{{/* Person JSON-LD: sameAs ties the 4 social accounts to one identity, the main signal for name queries on a hub site. Receives .Site (cached partial). */}}
+{{ $author := .Params.author }}
+{{ $sameAs := slice }}
+{{ range $author.links }}
+  {{ range $k, $v := . }}
+    {{ if ne $k "email" }}{{ $sameAs = $sameAs | append $v }}{{ end }}
+  {{ end }}
+{{ end }}
+{{ $img := resources.Get $author.image }}
+{{ $person := dict
+  "@context" "https://schema.org"
+  "@type" "Person"
+  "name" $author.name
+  "url" .BaseURL
+  "jobTitle" "Senior Software Engineer"
+  "worksFor" (dict "@type" "Organization" "name" "Expedia Group")
+  "sameAs" $sameAs }}
+{{ with $img }}{{ $person = merge $person (dict "image" .Permalink) }}{{ end }}
+<script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
