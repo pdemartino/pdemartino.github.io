@@ -17,3 +17,4 @@
   "sameAs" $sameAs }}
 {{ with $img }}{{ $person = merge $person (dict "image" .Permalink) }}{{ end }}
 <script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
+<script data-goatcounter="https://pdemartino.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
